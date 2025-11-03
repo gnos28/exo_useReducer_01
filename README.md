@@ -1,16 +1,34 @@
-# React + Vite
+# Exercice React : Gérer un Formulaire avec `useReducer`
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bienvenue dans cet exercice ! L'objectif est de vous familiariser avec le hook `useReducer` en l'utilisant pour gérer l'état d'un formulaire de connexion.
 
-Currently, two official plugins are available:
+Toutes les instructions nécessaires sont affichées directement sur la page de l'application et dans les commentaires du fichier `src/App.jsx`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Objectif
 
-## React Compiler
+Vous allez implémenter la logique d'un formulaire de connexion qui doit gérer plusieurs états : les valeurs des champs, l'état de chargement (pendant une fausse requête réseau), les messages d'erreur, et l'état de connexion de l'utilisateur.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Pour commencer
 
-## Expanding the ESLint configuration
+1.  **Lancez le projet** :
+    ```bash
+    npm install
+    npm run dev
+    ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2.  **Ouvrez le projet** :
+    Ouvrez votre navigateur à l'adresse indiquée par Vite (généralement `http://localhost:5173`). Vous verrez le formulaire de base et les instructions détaillées.
+
+3.  **Modifiez le code** :
+    Ouvrez le fichier `src/App.jsx` dans votre éditeur de code et suivez les commentaires `// TODO` pour compléter l'exercice.
+
+## Étapes de l'exercice
+
+Les étapes principales que vous devrez suivre sont :
+
+1.  **Définir l'état initial** (`initialState`) qui représentera tous les états possibles de votre formulaire.
+2.  **Créer la fonction `reducer`** (`loginReducer`) qui contiendra toute la logique de mise à jour de l'état en fonction des actions reçues.
+3.  **Initialiser le hook `useReducer`** dans le composant `App` pour obtenir le `state` et la fonction `dispatch`.
+4.  **Connecter le JSX** au `state` et à `dispatch` pour que l'interface utilisateur soit interactive et reflète l'état actuel.
+
+Bon courage !
